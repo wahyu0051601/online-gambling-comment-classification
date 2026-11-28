@@ -1,0 +1,5 @@
+IMPORTANT: This archive contains the original, unredacted research dataset.
+It may include account identifiers and YouTube video/channel metadata. Confirm that
+you have the legal and platform-policy basis to redistribute it publicly before
+uploading to a public repository. Do not attempt to identify, contact, profile, or
+harass commenters.
